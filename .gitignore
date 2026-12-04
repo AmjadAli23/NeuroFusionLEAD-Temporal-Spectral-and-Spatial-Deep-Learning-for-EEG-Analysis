@@ -1,0 +1,18 @@
+# Data, outputs, trained models (do not commit subject-level EEG recordings)
+data/
+outputs/
+results/
+*.dat
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+# Notebook / Python runtime
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
